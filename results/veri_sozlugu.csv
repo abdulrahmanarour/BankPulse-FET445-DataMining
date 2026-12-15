@@ -1,0 +1,22 @@
+Değişken Adı,Açıklama,Tür,Birim / Kategoriler,Eksik Değer (%),Rol
+age,Müşterinin yaşı,Sayısal,Yıl (17 - 98),%0.00,Öznitelik
+job,Müşterinin meslek grubu,Kategorik,"12 kategori (admin., blue-collar, technician, unknown vb.)",%0.00 (unknown: %0.80),Öznitelik
+marital,Medeni durum,Kategorik,"4 kategori (married, single, divorced, unknown)",%0.00 (unknown: %0.19),Öznitelik
+education,Eğitim düzeyi,Kategorik (Sıralı),"8 kategori (university.degree, high.school, unknown vb.)",%0.00 (unknown: %4.20),Öznitelik
+default,Kredi temerrüdü (gecikmiş borç) durumu,İkili / Kategorik,"no, yes, unknown",%0.00 (unknown: %20.88),Öznitelik
+housing,Konut kredisi bulunma durumu,İkili / Kategorik,"no, yes, unknown",%0.00 (unknown: %2.40),Öznitelik
+loan,Bireysel kredi bulunma durumu,İkili / Kategorik,"no, yes, unknown",%0.00 (unknown: %2.40),Öznitelik
+contact,İletişim kurulan kanal türü,Kategorik,"cellular, telephone",%0.00,Öznitelik
+month,Son iletişimin gerçekleştiği ay,Kategorik,10 ay (mar - dec),%0.00,Öznitelik
+day_of_week,Son iletişimin gerçekleştiği haftanın günü,Kategorik,"5 iş günü (mon, tue, wed, thu, fri)",%0.00,Öznitelik
+duration,Son aramanın saniye cinsinden süresi,Sayısal,Saniye (0 - 4918),%0.00,Dışarıda Bırakılan (Veri Sızıntısı)
+campaign,Mevcut kampanya kapsamında yapılan toplam arama sayısı,Sayısal,Adet (1 - 56),%0.00,Öznitelik
+pdays,Önceki kampanyadan sonra geçen gün sayısı (999: aranmadı),Sayısal,Gün (0 - 27 ve 999),%0.00,Öznitelik
+previous,Mevcut kampanyadan önce yapılan arama sayısı,Sayısal,Adet (0 - 7),%0.00,Öznitelik
+poutcome,Önceki pazarlama kampanyasının sonucu,Kategorik,"nonexistent, failure, success",%0.00,Öznitelik
+emp.var.rate,İstihdam değişim oranı (çeyreklik gösterge),Sayısal,Oran (-3.4 ile +1.4),%0.00,Öznitelik
+cons.price.idx,Tüketici fiyat endeksi (aylık gösterge),Sayısal,Endeks (92.201 - 94.767),%0.00,Öznitelik
+cons.conf.idx,Tüketici güven endeksi (aylık gösterge),Sayısal,Endeks (-50.8 ile -26.9),%0.00,Öznitelik
+euribor3m,3 aylık Euribor faiz oranı (günlük gösterge),Sayısal,Yüzde (0.634 - 5.045),%0.00,Öznitelik
+nr.employed,Çalışan sayısı göstergesi (çeyreklik),Sayısal,Bin kişi (4963.6 - 5228.1),%0.00,Öznitelik
+y,Müşterinin vadeli mevduat hesabına abone olma durumu,İkili (Hedef),"no (0), yes (1)",%0.00,Hedef Değişken

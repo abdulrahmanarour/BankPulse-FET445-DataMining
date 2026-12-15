@@ -1,0 +1,10 @@
+Kategori,Model,Öznitelik Alt Kümesi,Eğitim PR-AUC (Ort),ÇD PR-AUC (Ort ± SS),ÇD F1 (Ort ± SS),ÇD Recall (Ort ± SS),ÇD Precision (Ort ± SS),Test PR-AUC,Test F1,Test Recall,Test Precision,Eğitim Süresi (sn)
+Kukla Model,DummyClassifier (Majority Class),Tüm Öznitelikler (63),0.1127,0.1127 ± 0.0001,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0000 ± 0.0000,0.1127,0.0000,0.0000,0.0000,6.03
+Temel Model,Lojistik Regresyon (Logistic Regression),Tüm Öznitelikler (63),0.4521,0.4458 ± 0.0126,0.4501 ± 0.0080,0.6222 ± 0.0129,0.3526 ± 0.0070,0.4460,0.4617,0.6455,0.3593,7.8
+Temel Model,Lojistik Regresyon (Logistic Regression),Filtre: ANOVA-F (20),0.4388,0.4362 ± 0.0076,0.4524 ± 0.0123,0.6141 ± 0.0175,0.3581 ± 0.0101,0.4403,0.4672,0.6444,0.3664,5.58
+Temel Model,Gaussian Naive Bayes (GaussianNB),Tüm Öznitelikler (63),0.3523,0.3509 ± 0.0127,0.4222 ± 0.0140,0.4503 ± 0.0181,0.3975 ± 0.0129,0.3615,0.4337,0.4666,0.4051,3.78
+Temel Model,Gaussian Naive Bayes (GaussianNB),Filtre: ANOVA-F (20),0.3553,0.3535 ± 0.0127,0.4238 ± 0.0127,0.4193 ± 0.0217,★ 0.4294 ± 0.0164,0.3630,0.4294,0.4213,★ 0.4378,3.65
+Topluluk Modeli,Rastgele Orman (Random Forest),Tüm Öznitelikler (63),0.5554,★ 0.4680 ± 0.0171,★ 0.4827 ± 0.0097,0.6098 ± 0.0101,0.3995 ± 0.0099,0.4853,★ 0.5038,0.6358,0.4173,64.66
+Topluluk Modeli,Rastgele Orman (Random Forest),Filtre: ANOVA-F (20),0.5048,0.4651 ± 0.0150,0.4707 ± 0.0117,★ 0.6295 ± 0.0128,0.3759 ± 0.0112,0.4758,0.4882,0.6595,0.3876,41.08
+Topluluk Modeli,HistGradientBoosting,Tüm Öznitelikler (63),0.5252,0.4657 ± 0.0193,0.4703 ± 0.0094,0.6222 ± 0.0100,0.3781 ± 0.0104,★ 0.4862,0.4879,0.6541,0.3891,25.65
+Topluluk Modeli,HistGradientBoosting,Filtre: ANOVA-F (20),0.4982,0.4614 ± 0.0141,0.4682 ± 0.0118,0.6246 ± 0.0129,0.3744 ± 0.0105,0.4717,0.4804,★ 0.6616,0.3771,16.98
