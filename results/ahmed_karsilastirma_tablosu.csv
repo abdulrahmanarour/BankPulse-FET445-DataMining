@@ -1,0 +1,10 @@
+Kategori,Model,Öznitelik Alt Kümesi,Eğitim PR-AUC (Ort),ÇD PR-AUC (Ort ± SS),ÇD F1 (Ort ± SS),ÇD Recall (Ort ± SS),ÇD Precision (Ort ± SS),Test PR-AUC,Test F1,Test Recall,Test Precision,Eğitim Süresi (sn)
+Kukla Model,DummyClassifier (Majority Class),Tüm Öznitelikler (63),0.1127,0.1127 ± 0.0001,0.0000 ± 0.0000,0.0000 ± 0.0000,0.0000 ± 0.0000,0.1127,0.0000,0.0000,0.0000,8.19
+Temel Model,k-En Yakın Komşu (k-NN),Tüm Öznitelikler (63),0.4763,0.4241 ± 0.0136,0.3517 ± 0.0062,0.2404 ± 0.0071,★ 0.6562 ± 0.0183,0.4480,0.3426,0.2317,★ 0.6575,1290.04
+Temel Model,k-En Yakın Komşu (k-NN),Gömülü: Ağaç Önemi (20),0.4817,0.4282 ± 0.0142,0.3791 ± 0.0135,0.2719 ± 0.0139,0.6271 ± 0.0140,0.4540,0.3804,0.2683,0.6535,554.32
+Temel Model,Karar Ağacı (Decision Tree),Tüm Öznitelikler (63),0.51,0.4187 ± 0.0151,0.4527 ± 0.0059,0.6055 ± 0.0237,0.3622 ± 0.0132,0.4443,0.4731,0.6358,0.3768,20.34
+Temel Model,Karar Ağacı (Decision Tree),Gömülü: Ağaç Önemi (20),0.5064,0.4330 ± 0.0140,0.4545 ± 0.0157,0.6023 ± 0.0227,0.3663 ± 0.0247,0.4455,0.4876,0.6347,0.3958,71.51
+Topluluk Modeli,Extra Trees,Tüm Öznitelikler (63),0.5633,0.4629 ± 0.0177,0.4645 ± 0.0099,0.6144 ± 0.0091,0.3735 ± 0.0111,★ 0.4780,★ 0.4877,0.6412,0.3935,148.69
+Topluluk Modeli,Extra Trees,Gömülü: Ağaç Önemi (20),0.508,★ 0.4658 ± 0.0154,★ 0.4688 ± 0.0124,★ 0.6171 ± 0.0085,0.3782 ± 0.0150,0.4778,0.4873,★ 0.6433,0.3922,111.37
+Topluluk Modeli,AdaBoost,Tüm Öznitelikler (63),0.3125,0.3127 ± 0.0110,0.4476 ± 0.0100,0.5950 ± 0.0147,0.3587 ± 0.0084,0.3310,0.4594,0.6121,0.3676,14.03
+Topluluk Modeli,AdaBoost,Gömülü: Ağaç Önemi (20),0.3125,0.3127 ± 0.0110,0.4476 ± 0.0100,0.5950 ± 0.0147,0.3587 ± 0.0084,0.3310,0.4594,0.6121,0.3676,50.17
