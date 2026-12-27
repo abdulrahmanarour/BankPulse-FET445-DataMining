@@ -4,7 +4,7 @@
 **Problem Türü:** Sınıflandırma (`Classification`)  
 **Veri Seti:** Bank Marketing (`bank-additional-full.csv`) — UCI Machine Learning Repository (Lisans: CC BY 4.0) [1]  
 **GitHub Deposu:** [https://github.com/abdulrahmanarour/BankPulse-FET445-DataMining](https://github.com/abdulrahmanarour/BankPulse-FET445-DataMining)  
-**Sunum Videosu (YouTube):** `[YouTube Video Bağlantısı Buraya Eklenecek — Liste dışı veya Herkese açık, ≤ 10 dk]`
+**Sunum Videosu (YouTube):** [https://youtu.be/EakZS_uGJYo](https://youtu.be/EakZS_uGJYo) *(11:55)*
 
 ---
 
@@ -54,10 +54,10 @@ Projeyi yerel ortamda veya Google Colab üzerinde baştan sona yeniden üretmek 
    ```
 2. **Üye 1 Not Defterinin Çalıştırılması (Veri Hazırlığı, Ortak Bölme İndeksleri ve Filtre Yolu):**
    - `notebooks/AbdulRahmanAROUR_22040301131_BankPulse_FET445_1.ipynb` dosyasını baştan sona çalıştırın.
-   - Bu adım `data/bank-additional-full.csv` dosyasını doğrular (yerelde yoksa UCI arşivinden otomatik indirir), ortak bölme indekslerini `data/split_indices.json` olarak kaydeder ve `results/veri_sozlugu.csv`, `results/abdulrahman_karsilastirma_tablosu.csv` ile ilk 4 analiz grafiğini üretir.
+     - Bu adım `data/bank-additional-full.csv` dosyasını doğrular (yerelde yoksa UCI arşivinden otomatik indirir), ortak bölme indekslerini `data/split_indices.json` olarak kaydeder ve `results/veri_sozlugu.csv`, `results/abdulrahman_karsilastirma_tablosu.csv` ile ilk 4 analiz grafiğini üretir.
 3. **Üye 2 Not Defterinin Çalıştırılması (Tamamlayıcı EDA, Gömülü Seçim Yolu ve Hata Analizi):**
    - `notebooks/AhmedAboulila_22040301089_BankPulse_FET445_1.ipynb` dosyasını baştan sona çalıştırın.
-   - Bu adım `data/split_indices.json` ile aynı eğitim/test bölmesini doğrulayarak modelleri eğitir ve `results/ahmed_karsilastirma_tablosu.csv` ile hata analizi grafiklerini üretir.
+     - Bu adım `data/split_indices.json` ile aynı eğitim/test bölmesini doğrulayarak modelleri eğitir ve `results/ahmed_karsilastirma_tablosu.csv` ile hata analizi grafiklerini üretir.
 
 ---
 
@@ -87,9 +87,10 @@ BankPulse-FET445-DataMining/
 │   ├── fig3_ahmed_test_eval.png
 │   └── fig4_ahmed_error_analysis.png
 ├── reports/
+│   ├── AbdulRahmanAROUR_22040301131_BankPulse_FET445_Presentation.mp4
+│   ├── AbdulRahmanAROUR_22040301131_BankPulse_FET445_Presentation.pptx
 │   ├── AbdulRahmanAROUR_22040301131_BankPulse_FET445_ProjectOutline.pdf
-│   ├── AbdulRahmanAROUR_22040301131_BankPulse_FET445_ProjectReport.pdf
-│   └── AbdulRahmanAROUR_22040301131_BankPulse_FET445_Presentation.pdf
+│   └── AbdulRahmanAROUR_22040301131_BankPulse_FET445_ProjectReport.pdf
 └── src/
 ```
 
